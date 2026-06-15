@@ -1,6 +1,6 @@
 # Pertussis Transmission Modelling — Shanghai
 
-This repository contains the data and MATLAB codes used in a study of pertussis (whooping cough) transmission dynamics in Shanghai, China, including model fitting and vaccine impact assessment. The analysis is described in full in the accompanying manuscript (`pertussis_shanghai_20260612_clean.pdf`).
+This repository contains the data and MATLAB codes used in a study of pertussis (whooping cough) transmission dynamics in Shanghai, China, including model fitting and vaccine impact assessment. The analysis is described in full in the accompanying manuscript ('Waning immunity and the emergence of MRBP-MT28 drive pertussis resurgence in Shanghai: a modelling impact assessment of booster and maternal vaccination').
 
 ---
 
